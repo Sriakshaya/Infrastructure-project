@@ -1,0 +1,71 @@
+body {
+    background-color: #020B17;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.chart-container {
+    width: 90%;
+    max-width: 1000px;
+    height: 60vh;
+    min-height: 400px;
+}
+
+.heading {
+    font-size: 32px;
+    color: white;
+    font-family: Logo2;
+}
+
+.buttons-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.chart-button {
+    background-color: #3498db;
+    color: white;
+    font-size: 18px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.chart-button:hover {
+    background-color: #2980b9;
+}
+
+.GoBack {
+    background-color: transparent;
+    color: white;
+    font-size: 24px;
+    font-family: Logo2;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.GoBack:hover {
+    text-shadow: 5px 5px 18px rgb(254, 233, 233);
+    transform: scale(1.2);
+}
+
+@font-face {
+    font-family: Logo2;
+    src: url(../Assest/Cinzel-Regular.otf);
+}
+.myVideo{
+    min-width: 100%;
+    min-width: 100%;
+    position: fixed;
+    z-index: -1;
+    opacity: 0.65;
+}

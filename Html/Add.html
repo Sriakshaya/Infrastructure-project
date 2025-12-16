@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Infrastructure Management</title>
+    <link rel="stylesheet" href="../css/Add.css">
+</head>
+<body>
+    <video autoplay muted loop class="myVideo">
+        <source class="Video" src="../Assest/ProjectVideo - Made with Clipchamp.mp4"type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+    <div class="Main">
+        <div class="Heading">Add Your Infrastructure</div>
+        <div class="MainClass">
+            <div class="Product">
+                <div class="ProductName">Select The Product</div>
+                <div class="ProductOption">
+                    <select id="productSelect" name="productt">
+                        <option value="fan">Fan</option>
+                        <option value="light">Light</option>
+                        <option value="wifi">WiFi</option>
+                        <option value="chairs">Chairs</option>
+                        <option value="tv">TV</option>
+                        <option value="projector">Projector</option>
+                    </select>
+                </div>
+            </div>
+            <div class="Product">
+                <div class="ProductName">Select The Place</div>
+                <div class="ProductOption">
+                    <select id="placeSelect" name="placeSelect">
+                        <option value="Hall-1.1">Hall-1.1</option>
+                        <option value="Hall-1.2">Hall-1.2</option>
+                        <option value="Hall-2.1">Hall-2.1</option>
+                        <option value="Hall-2.2">Hall-2.2</option>
+                        <option value="Bay-3.1">Bay-3.1</option>
+                        <option value="Bay-3.2">Bay-3.2</option>
+                        <option value="Bay-3.3">Bay-3.3</option>
+                        <option value="Bay-3.4">Bay-3.4</option>
+                        <option value="Hall-4.1">Hall-4.1</option>
+                        <option value="Hall-4.2">Hall-4.2</option>
+                        <option value="Hall-5.1">Hall-5.1</option>
+                        <option value="Hall-5.2">Hall-5.2</option>
+                    </select>
+                </div>
+            </div>
+            <div class="WhichHall">
+                <div class="Section1">Number Of Items</div>
+                <div><input type="number" id="itemCount" class="Section2" placeholder="00" value="0"></div>
+                <div><button id="addBtn" class="Section3">ADD(+)</button></div>
+                <div><button id="removeBtn" class="Section4">REMOVE(-)</button></div>
+                <div><button id="submitBtn" class="Section5">SUBMIT</button></div>
+            </div>
+            
+        </div>
+    </div>
+    <button onclick="goBack()" class="GoBack">Dashboard</button>
+
+    <script type="module" src="../js/Add.js"></script>
+</body>
+</html>

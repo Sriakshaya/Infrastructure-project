@@ -1,0 +1,171 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #020B17;
+    flex-wrap: wrap;
+    margin: 0;  /* Corrected margin to 0 */
+    user-select: none;
+    flex-direction: column;
+}
+.myVideo{
+    min-width: 100%;
+    min-width: 100%;
+    position: fixed;
+    z-index: -1;
+    opacity: 0.65;
+}
+
+.Main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.Heading {
+    height: 20vh;  /* Adjusted to use viewport height */
+    width: 100%;
+    font-size: 34px;
+    font-family: Logo2;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@font-face {
+    font-family: Logo2;
+    src: url(../Assest/Cinzel-Regular.otf);
+}
+
+.MainClass {
+    height: 80vh;  /* Adjusted to use viewport height */
+    width: 90%;  /* Changed to a percentage for responsiveness */
+    max-width: 500px;  /* Set a maximum width */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    background-color: #1C1F23;
+    flex-direction: column;
+    padding: 20px;  /* Added padding */
+    box-sizing: border-box;
+    opacity: 0.95;
+}
+
+.Product, .WhichHall {
+    gap: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;  /* Stack items vertically */
+}
+
+.ProductName {
+    color: white;
+    font-size: 24px;
+    font-family: Logo2;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+option {
+    font-size: 24px;
+    font-family: Logo2;
+    color: white;
+    background-color: #1C1F23;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+}
+
+#productSelect, #placeSelect {
+    font-size: 24px;
+    font-family: Logo2;
+    background-color: #020B17;
+    border: 2px solid white;
+    color: white;
+    width: 100%;  /* Full width */
+    padding: 10px;  /* Added padding */
+    box-sizing: border-box;  /* Include padding and border in element's total width and height */
+}
+
+.Section1 {
+    color: white;
+    font-size: 24px;
+    font-family: Logo2;
+    display: flex;
+}
+
+.Section2 {
+    color: white;
+    font-size: 24px;
+    font-family: Logo2;
+    display: flex;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    width: 70px;
+    text-align: center;  /* Center align the text */
+}
+
+.Section3, .Section4, .section5 {
+    color: white;
+    font-size: 24px;
+    font-family: Logo2;
+    display: flex;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;  /* Added cursor pointer */
+    margin: 10px 0;  /* Added margin */
+}
+
+.Section3:hover, .Section4:hover, .Section5:hover {
+    transform: scale(1.21);
+    text-shadow: 5px 5px 15px white;
+}
+
+@media (max-width: 600px) {
+    .Heading {
+        font-size: 28px;
+    }
+
+    .ProductName, .Section1 {
+        font-size: 20px;
+    }
+
+    option, #productSelect, #placeSelect, .Section2 {
+        font-size: 20px;
+    }
+
+    .MainClass {
+        width: 100%;  /* Full width on smaller screens */
+        height: auto;  /* Auto height */
+        padding: 10px;  /* Reduced padding */
+    }
+}
+.GoBack,.Section5 {
+    background-color: transparent;
+    color: white;
+    font-size: 24px;
+    font-family: Logo2;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.GoBack:hover,.Section5:hover {
+    text-shadow: 5px 5px 18px rgb(254, 233, 233);
+    transform: scale(1.2);
+}
